@@ -10,21 +10,25 @@ public:
         int i = 0;
         int j = n - 1;
 
-        while (i <= j) {
-
-            int sum = people[i] + people[j];
-
-            if (sum <= limit) {
+         while(i<=j){
+            int sum =people[i]+people[j];
+            if(sum==limit){
                 c++;
                 i++;
                 j--;
-            }
-            else {
-                c++;
-                j--;
-            }
-        }
+                }
+             else if(sum>limit){
+                    c++;
+                
+                    j--;
 
+                }
+                else{
+            c++;
+            i++;
+            j--;
+                }
+         }
         return c;
     }
 };
