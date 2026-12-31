@@ -168,6 +168,7 @@ A collection of my LeetCode solutions in C++, focused on Data Structures, Algori
 | [0171-excel-sheet-column-number](https://github.com/2k25adityasharma/Leetcode-/tree/master/0171-excel-sheet-column-number) |
 | [0290-word-pattern](https://github.com/2k25adityasharma/Leetcode-/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/2k25adityasharma/Leetcode-/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/2k25adityasharma/Leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/2k25adityasharma/Leetcode-/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/2k25adityasharma/Leetcode-/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0692-top-k-frequent-words](https://github.com/2k25adityasharma/Leetcode-/tree/master/0692-top-k-frequent-words) |
@@ -293,6 +294,7 @@ A collection of my LeetCode solutions in C++, focused on Data Structures, Algori
 | [0234-palindrome-linked-list](https://github.com/2k25adityasharma/Leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/2k25adityasharma/Leetcode-/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/2k25adityasharma/Leetcode-/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/2k25adityasharma/Leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0876-middle-of-the-linked-list](https://github.com/2k25adityasharma/Leetcode-/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/2k25adityasharma/Leetcode-/tree/master/0881-boats-to-save-people) |
 | [0917-reverse-only-letters](https://github.com/2k25adityasharma/Leetcode-/tree/master/0917-reverse-only-letters) |
